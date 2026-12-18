@@ -310,10 +310,7 @@ performance. We adjusted the speed of individual sections and tested
 whether Romi could still follow the line, complete its turns, and
 transition between maneuvers consistently.
 
-[Add your official result and any specific trial results after the
-demonstration. Include plots or scheduler profiler results if they
-help support a claim.]
-The official time for the Final Presented Run
+The official time for the Final Presented Run was 35.78 seconds. It ran smoothly, although it almost overshot the line after CP#3.
 
 ## Demonstration Videos
 
@@ -322,10 +319,18 @@ The official time for the Final Presented Run
 [Add a link or embed the official run. Explain what the viewer should
 watch for and what Romi completed.]
 
+In the official run, Romi did a good job of line following and maintaining a good speed. The IMU did not function as well as in the practice runs, maybe because the batteries were switched allowing for a more responsive turn.
+
 ### Additional Trials
 
-[Add links to additional recorded trials. Describe what they show
-about the robot's performance and repeatability.]
+![Diagram showing communication between the Romi software tasks](images/task-diagram.png)
+
+*Video 2. Time Trial the day before the Final Run.*
+
+![Diagram showing communication between the Romi software tasks](images/task-diagram.png)
+
+*Video 3. Time Trial minutes before the Final Run.*
+
 
 ## Challenges and Improvements
 
