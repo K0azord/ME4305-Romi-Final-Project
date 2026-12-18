@@ -313,6 +313,7 @@ transition between maneuvers consistently.
 [Add your official result and any specific trial results after the
 demonstration. Include plots or scheduler profiler results if they
 help support a claim.]
+The official time for the Final Presented Run
 
 ## Demonstration Videos
 
