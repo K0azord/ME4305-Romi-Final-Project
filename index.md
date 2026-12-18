@@ -12,8 +12,8 @@ title: Autonomous Romi Robot
 ## Project Overview
 
 The goal of this project was to program an autonomous Romi robot to
-complete a game track as quickly and consistently as possible. To navigate
-the course, Romi combined line following, lane changing, encoder-based
+complete a game track as quickly and consistently as possible. To make its way through
+the course, Romi used line following, lane changing, encoder-based
 distance measurements, IMU-guided turns, and bump-sensor detection.
 
 Our team developed and tuned the robot's hardware and software so that
@@ -21,7 +21,7 @@ these behaviors could work together throughout the track.
 
 ## Our Strategy
 
-Romi navigates the track through a series of maneuvers controlled by a
+Romi navigates the track through maneuvers controlled by a
 track task. The task activates other behaviors and uses sensor readings
 or completed movements to determine when to move to the next stage.
 
@@ -30,7 +30,7 @@ or completed movements to determine when to move to the next stage.
    The robot estimates its sideways displacement and reverses its commanded
    yaw direction partway through the maneuver.
 
-2. **Line following and garage approach:** After the lane change, Romi
+2. **Line following and garage entry:** After the lane change, Romi
    follows the line until the line-following task detects an all-white
    region, an all-black region, or an invalid line position. It then
    performs a short clockwise turn, drives forward a measured distance,
