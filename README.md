@@ -25,6 +25,7 @@ structure, and demonstration results.
 - A serial connection for the user interface and calibration
 
 ## Important Files
+**The robot’s Python code is in the 12-17-26-LabFiles folder.**
 
 - `main.py`: Creates the hardware and software objects, loads or performs
   calibration, and configures the task scheduler.
