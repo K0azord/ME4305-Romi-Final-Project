@@ -7,7 +7,7 @@ title: Autonomous Romi Robot
 
 **ME 4305 Final Project**
 
-[View the project code on GitHub](https://github.com/K0azord/ME4305-Romi-Final-Project/tree/main)
+[View the project code on GitHub](https://github.com/K0azord/ME4305-Romi-Final-Project)
 
 ## Project Overview
 
