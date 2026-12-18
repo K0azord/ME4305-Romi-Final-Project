@@ -316,18 +316,34 @@ The official time for the Final Presented Run was 35.78 seconds. It ran smoothly
 
 ### Official Run
 
-[Add a link or embed the official run. Explain what the viewer should
-watch for and what Romi completed.]
-
 In the official run, Romi did a good job of line following and maintaining a good speed. The IMU did not function as well as in the practice runs, maybe because the batteries were switched allowing for a more responsive turn.
+
+<iframe width="560" height="315"
+  src="https://youtu.be/ij_EjSbYMPk"
+  title="Official Romi Demonstration"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+
+*Video 1. Final Run Time Trial.*
 
 ### Additional Trials
 
-![Diagram showing communication between the Romi software tasks](images/task-diagram.png)
+<iframe width="560" height="315"
+  src="https://youtu.be/Q4NFY2NZehI"
+  title="Romi Test 1"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
 
 *Video 2. Time Trial the day before the Final Run.*
 
-![Diagram showing communication between the Romi software tasks](images/task-diagram.png)
+<iframe width="560" height="315"
+  src="https://youtu.be/kWbKYHr3cU8"
+  title="Romi Test 2"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
 
 *Video 3. Time Trial minutes before the Final Run.*
 
@@ -344,8 +360,7 @@ contact.
 We tuned the speeds and maneuver thresholds through repeated trials,
 balancing faster travel with consistent navigation.
 
-[Add any limitations that remained in the final demonstration and
-specific improvements you would make with more time.]
+With more time, we would have improved the scheduler to be as efficient as possible. This would update our sensors as fast as possible, giving the best time we could get.
 
 ## Team and Contributions
 
