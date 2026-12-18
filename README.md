@@ -9,7 +9,7 @@ IMU-guided turns, and bump sensors to navigate the course.
 
 ## Project Portfolio
 
-[View the Romi project portfolio](YOUR-GITHUB-PAGES-URL)
+[View the Romi project portfolio](https://github.com/K0azord/ME4305-Romi-Final-Project)
 
 The portfolio explains our track strategy, control system, task
 structure, and demonstration results.
