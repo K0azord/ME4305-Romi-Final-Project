@@ -202,9 +202,102 @@ desired heading more slowly.
 
 ## System Diagrams
 
-[Add your task diagram, state-transition diagram, and/or feedback
-control diagram here. Explain what each diagram shows and make sure
-it matches the final code.]
+The diagrams below show how Romi's tasks communicate and how the
+individual state machines control the robot's behavior. Together, they
+show how user input and sensor feedback are translated into movements
+throughout the course.
+
+### Overall Task Diagram
+
+![Diagram showing communication between the Romi software tasks](images/task-diagram.png)
+
+*Figure 1. Communication between the user, track, line-following,
+lane-change, and motor tasks.*
+
+Figure 1 shows how the six scheduled tasks communicate. The user task
+starts the track task, which coordinates the course by enabling and
+disabling the lane-change, line-following, and motor tasks.
+
+All six tasks are configured with a period of 20 ms. The track task has
+the highest priority, the two motor tasks have the next highest priority,
+and the remaining tasks have a lower priority. Shared variables allow
+tasks to communicate when a maneuver should start or stop.
+
+### Track Task State Diagram
+
+![Track task state diagram](images/track-state-diagram.png)
+
+*Figure 2. Track task states and transitions for the overall course.*
+
+The track task controls the overall sequence of maneuvers. After a start
+command, it enables the lane-change task and then progresses through
+line following, the garage, the cup maneuver, the loop, and the final
+backup maneuver.
+
+The task uses shared flags, wheel-encoder positions, IMU heading, and
+bump-sensor readings to determine when maneuvers are complete. If the
+track-enable flag is cleared during a maneuver, the task returns to its
+initialization state.
+
+### Line-Following Task State Diagram
+
+![Line-following task state diagram](images/line-state-diagram.png)
+
+*Figure 3. Line-following task states.*
+
+The line-following task waits until it is enabled, then reads and
+normalizes the QTR sensor values. It calculates a centroid to estimate
+the line's position and uses that centroid to adjust the left and right
+wheel-speed requests.
+
+The task repeats the sensor-reading and motor-adjustment steps while a
+valid line is detected. All-white readings, all-black readings, or an
+invalid centroid cause the task to end the current line-following segment.
+
+### Lane-Change Task State Diagram
+
+![Lane-change task state diagram](images/lane-state-diagram.png)
+
+*Figure 4. Lane-change task states and displacement thresholds.*
+
+The lane-change task initially follows the line for 15 steering
+updates. It then uses IMU heading and wheel-encoder velocities to
+estimate Romi's lateral displacement.
+
+A proportional yaw controller adjusts the wheel-speed requests during
+the maneuver. At an estimated displacement of 84 mm, the task reverses
+the desired yaw direction. It ends the maneuver at an estimated
+displacement of 168 mm.
+
+### Motor Task State Diagram
+
+![Motor task state diagram](images/motor-state-diagram.png)
+
+*Figure 5. States used by each motor task.*
+
+Each wheel has a motor task that waits for an enable flag, initializes
+the encoder and observer, and updates the motor command. During
+closed-loop operation, the PI controller uses estimated wheel velocity
+to calculate motor effort.
+
+The motor task also supports response-data collection for motor tests.
+It can record 60 samples of time, position, measured velocity, estimated
+velocity, and voltage before passing the data to the user task.
+
+### User Task State Diagram
+
+![User task state diagram](images/user-state-diagram.png)
+
+*Figure 6. User interface task states and available commands.*
+
+The user task provides an interface for starting and testing Romi.
+Through the menu, the user can adjust settings such as motor speed,
+controller gains, and control mode. The interface also supports motor
+tests and line-following operation.
+
+Pressing the onboard button starts the track task. During a track run,
+another button press resets the relevant shared flags and stops the
+motor tasks.
 
 ## Testing and Results
 
