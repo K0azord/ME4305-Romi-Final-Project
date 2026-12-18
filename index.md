@@ -319,7 +319,7 @@ The official time for the Final Presented Run was 35.78 seconds. It ran smoothly
 In the official run, Romi did a good job of line following and maintaining a good speed. The IMU did not function as well as in the practice runs, maybe because the batteries were switched allowing for a more responsive turn.
 
 <iframe width="560" height="315"
-  src="https://youtu.be/ij_EjSbYMPk"
+  src="https://www.youtube.com/embed/ij_EjSbYMPk"
   title="Official Romi Demonstration"
   frameborder="0"
   allowfullscreen>
@@ -330,7 +330,7 @@ In the official run, Romi did a good job of line following and maintaining a goo
 ### Additional Trials
 
 <iframe width="560" height="315"
-  src="https://youtu.be/Q4NFY2NZehI"
+  src="https://www.youtube.com/embed/Q4NFY2NZehI"
   title="Romi Test 1"
   frameborder="0"
   allowfullscreen>
@@ -339,7 +339,7 @@ In the official run, Romi did a good job of line following and maintaining a goo
 *Video 2. Time Trial the day before the Final Run.*
 
 <iframe width="560" height="315"
-  src="https://youtu.be/kWbKYHr3cU8"
+  src="https://www.youtube.com/embed/kWbKYHr3cU8"
   title="Romi Test 2"
   frameborder="0"
   allowfullscreen>
